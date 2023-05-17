@@ -1,0 +1,7 @@
+![1](https://github.com/koraykilic96/card-matching-game/assets/79507990/df7abf58-cf29-48f9-8408-faedd2331bf3)
+![2](https://github.com/koraykilic96/card-matching-game/assets/79507990/a33efecb-8302-4096-b60a-b74877a4bd22)
+![3](https://github.com/koraykilic96/card-matching-game/assets/79507990/a6499334-f5e2-496e-9f57-f86f82dee5a0)
+![4](https://github.com/koraykilic96/card-matching-game/assets/79507990/d6d4058e-ea2a-492a-a4c1-7e21574561b6)
+![5](https://github.com/koraykilic96/card-matching-game/assets/79507990/2b662f99-86b3-4e1e-b0e7-d0e5b3fe97d3)
+![6](https://github.com/koraykilic96/card-matching-game/assets/79507990/6b756966-f0a7-4389-b52a-072d6d0d883b)
+![7](https://github.com/koraykilic96/card-matching-game/assets/79507990/8609fb99-67d9-4906-99f6-1a52a976fbdc)
